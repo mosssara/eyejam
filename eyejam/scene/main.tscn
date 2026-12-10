@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dogw010uycaky"]
+
+[ext_resource type="Script" uid="uid://b77pgvvqtpfj3" path="res://script/dialog_maneger.gd" id="1_itxqv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
+font_size = 32
+
+[node name="dialog maneger" type="CanvasLayer" unique_id=749619520]
+script = ExtResource("1_itxqv")
+
+[node name="dialog box" type="Control" parent="." unique_id=1667959367]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="ColorRect" type="ColorRect" parent="dialog box" unique_id=453782644]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.46666667)
+
+[node name="dialog text" type="Label" parent="dialog box" unique_id=2051002388]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "test"
+label_settings = SubResource("LabelSettings_xrivr")
