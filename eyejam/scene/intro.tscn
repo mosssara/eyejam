@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://dogw010uycaky"]
+
+[ext_resource type="Script" uid="uid://b77pgvvqtpfj3" path="res://script/dialog_maneger.gd" id="1_dlfbb"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
+font_size = 32
+
+[node name="dialog maneger" type="CanvasLayer" unique_id=749619520]
+script = ExtResource("1_dlfbb")
+
+[node name="dialog box" type="Control" parent="." unique_id=1667959367]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 648.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="dialog box" unique_id=453782644]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -50.0
+offset_bottom = -50.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.46666667)
+
+[node name="dialog text" type="Label" parent="dialog box" unique_id=2051002388]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -50.0
+offset_bottom = -50.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "test"
+label_settings = SubResource("LabelSettings_xrivr")
+
+[node name="choice box" type="Control" parent="." unique_id=1193728123]
+layout_mode = 3
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = 42.0
+offset_bottom = 184.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="choice1" type="Button" parent="choice box" unique_id=1964930065]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.020833334
+anchor_top = 0.52112675
+anchor_right = 0.2361111
+anchor_bottom = 1.0070423
+offset_left = 561.0
+offset_right = 561.0
+grow_vertical = 2
+text = "Yes"
+
+[node name="choice2" type="Button" parent="choice box" unique_id=1649984885]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -292.0
+offset_top = 3.0
+offset_right = -44.0
+offset_bottom = 72.0
+grow_horizontal = 0
+grow_vertical = 2
+text = "No"
+
+[connection signal="button_down" from="choice box/choice1" to="." method="_on_choice_1_button_down"]
+[connection signal="button_down" from="choice box/choice2" to="." method="_on_choice_2_button_down"]

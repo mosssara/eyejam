@@ -1,52 +1,24 @@
-{
-  "start": { "name": "Priest", "text": "Do you… remember?", "next": "1" },
-  "1": { "name": "Priest", "text": "That day.", "next": "2" },
-  "2": { "name": "Priest", "text": "When you started believing in them?", "next": "3" },
-  "3": { "name": "", "text": "I don't know.", "next": "4" },
-  "4": { "name": "", "text": "It's been far… too long.", "next": "5" },
-  "5": { "name": "", "text": "…", "next": "6" },
-  "6": { "name": "Priest", "text": "It's time.", "next": "7" },
-  "7": { "name": "Priest", "text": "This priest… has waited long enough.", "next": "8" },
-  "8": { "name": "Priest", "text": "It's time for this priest… to finally see them.", "next": "task1" },
+	{
+	  "start": { "name": "Boss", "text": "Hey, you're probably new here.", "next": "1" },
+	  "1": {
+		"name": "Boss",
+		"text": "Need help?",
+		"choices": [
+		  { "text": "Yes.", "next": "tutorial_1" },
+		  { "text": "I know how this is done.", "next": "skip_1" }
+		]
+	  },
 
-  "9": { "name": "Priest", "text": "A former priest wrote this book.", "next": "10" },
-  "10": { "name": "Priest", "text": "It will help you greatly with the ritual.", "next": "11" },
-  "11": { "name": "", "text": "…", "next": "12" },
-  "12": { "name": "Priest", "text": "Disappointed?", "next": "13" },
-  "13": { "name": "", "text": "Yes.", "next": "14" },
-  "14": { "name": "Priest", "text": "Why?", "next": "15" },
-  "15": { "name": "", "text": "Is all this necessary?", "next": "16" },
-  "16": { "name": "Priest", "text": "Yes… if you want to see them.", "next": "17" },
+	"tutorial_1": { "name": "Boss", "text": "Alright.", "next": "tutorial_2" },
+	"tutorial_2": { "name": "Boss", "text": "Your main job is security in this town.", "next": "tutorial_3" },
+	"tutorial_3": { "name": "Boss", "text": "But this town isn't exactly normal.", "next": "tutorial_4" },
+	"tutorial_4": { "name": "Boss", "text": "For some reason, this town really attracts… that type of people. You know?", "next": "tutorial_5" },
+	"tutorial_5": { "name": "Boss", "text": "You can't exactly deal with them on your own.", "next": "tutorial_6" },
+	"tutorial_6": { "name": "Boss", "text": "Instead of outright reject them", "next": "tutorial_7" },
+	"tutorial_7": { "name": "Boss", "text": "We just Control the gate", "next": "tutorial_8" },
+	"tutorial_8": { "name": "Boss", "text": "So, take this.", "next": "2" },
 
-  "17": { "name": "Priest", "text": "First step. The scent… of them.", "next": "18" },
-  "18": { "name": "", "text": "…", "next": "19" },
-  "19": { "name": "Priest", "text": "You still don't believe in their existence?", "next": "20" },
-  "20": { "name": "", "text": "…", "next": "21" },
-  "21": { "name": "Priest", "text": "Well. Take your time.", "next": "22" },
-  "22": { "name": "Priest", "text": "Next… is their part.", "next": "23" },
+	"2": { "name": "Boss", "text": "here is a checklist and a pen", "next": "3" },
+	"3": { "name": "Boss", "text": "just tick whatever box that you are sure", "next": "end" }
 
-  "23": { "name": "", "text": "Have they ever answered our prayers?", "next": "24" },
-  "24": { "name": "Priest", "text": "…", "next": "25" },
-  "25": { "name": "Priest", "text": "They answer no one.", "next": "26" },
-  "26": { "name": "Priest", "text": "Unless one is worthy enough.", "next": "27" },
-  "27": { "name": "", "text": "…", "next": "28" },
-  "28": { "name": "Priest", "text": "Bring me the knife.", "next": "29" },
-
-  "29": { "name": "Priest", "text": "No more words are needed.", "next": "30" },
-  "30": { "name": "Priest", "text": "You know what comes next, don't you?", "next": "31" },
-
-  "31": { "name": "Priest", "text": "After… t…his…", "next": "32" },
-  "32": { "name": "Priest", "text": "Take… the mask.", "next": "33" },
-  "33": { "name": "Priest", "text": "I h…ope… you can… have an aud…ience t…oo.", "next": "34" },
-  "34": { "name": "Priest", "text": "Lord… I… a…m… here.", "next": "35" },
-  "35": { "name": "Priest", "text": "F…a…r…e…", "next": "36" },
-  "36": { "name": "Priest", "text": "W…e…l…l.", "next": "37" },
-
-  "37": { "name": "", "text": "…", "next": "38" },
-  "38": { "name": "", "text": "……", "next": "39" },
-  "39": { "name": "", "text": "Did he…", "next": "40" },
-  "40": { "name": "", "text": "Is it… a… success?", "next": "41" },
-  "41": { "name": "", "text": "Does any of this…", "next": "42" },
-  "42": { "name": "", "text": "matter?", "next": "43" },
-  "43": { "name": "", "text": "Was it worth it?", "next": null }
-}
+	}

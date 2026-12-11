@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cijctggrp2jg5"]
+
+[ext_resource type="Script" uid="uid://cvvam4x0kkmma" path="res://script/passer.gd" id="1_rj41b"]
+[ext_resource type="Texture2D" uid="uid://by37x7a06txod" path="res://icon.svg" id="2_7p4d2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_7p4d2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1983699403]
+script = ExtResource("1_rj41b")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=883223644]
+sprite_frames = SubResource("SpriteFrames_xrivr")
