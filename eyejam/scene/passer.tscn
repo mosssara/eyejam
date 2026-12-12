@@ -14,8 +14,17 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Node2D" type="Node2D" unique_id=1983699403]
+[node name="passer" type="Node2D" unique_id=1983699403]
 script = ExtResource("1_rj41b")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=883223644]
 sprite_frames = SubResource("SpriteFrames_xrivr")
+
+[node name="Timer" type="Timer" parent="." unique_id=793075967]
+one_shot = true
+
+[node name="Timer2" type="Timer" parent="." unique_id=1831925474]
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]

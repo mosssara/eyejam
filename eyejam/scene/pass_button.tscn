@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cssbb6gxps03u"]
+
+[ext_resource type="Script" uid="uid://vk2sfcvbsa1f" path="res://script/pass_button.gd" id="1_o0ht0"]
+[ext_resource type="Texture2D" uid="uid://xp4eg81c75p6" path="res://assets/book.png" id="2_rj6nk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(110, 112.59668)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
+size = Vector2(91.12398, 99)
+
+[node name="pass_button" type="Node2D" unique_id=640981531]
+script = ExtResource("1_o0ht0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=614850129]
+texture_filter = 1
+scale = Vector2(5, 5)
+texture = ExtResource("2_rj6nk")
+region_enabled = true
+region_rect = Rect2(16, 256, 48, 32)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=112655240]
+volume_db = -20.0
+
+[node name="pass_but" type="Area2D" parent="." unique_id=848568586]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pass_but" unique_id=1748471875]
+position = Vector2(60, -1.5000012)
+scale = Vector2(0.91561794, 0.82501996)
+shape = SubResource("RectangleShape2D_xrivr")
+
+[node name="not_but" type="Area2D" parent="." unique_id=1421413219]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="not_but" unique_id=306270805]
+position = Vector2(-56.912045, 0.5)
+scale = Vector2(1.1216762, 1.0090693)
+shape = SubResource("RectangleShape2D_13qdw")
+
+[connection signal="move" from="." to="." method="_on_move"]
+[connection signal="input_event" from="pass_but" to="." method="_on_pass_but_input_event"]
+[connection signal="mouse_entered" from="pass_but" to="." method="_on_pass_but_mouse_entered"]
+[connection signal="mouse_exited" from="pass_but" to="." method="_on_pass_but_mouse_exited"]
+[connection signal="input_event" from="not_but" to="." method="_on_not_but_input_event"]
+[connection signal="mouse_entered" from="not_but" to="." method="_on_not_but_mouse_entered"]
+[connection signal="mouse_exited" from="not_but" to="." method="_on_not_but_mouse_exited"]

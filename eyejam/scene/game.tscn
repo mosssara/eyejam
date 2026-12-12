@@ -1,3 +1,35 @@
 [gd_scene format=3 uid="uid://cl6853lrv25gt"]
 
+[ext_resource type="PackedScene" uid="uid://cay4budgrcsqe" path="res://scene/blooddrawer.tscn" id="1_5kiuu"]
+[ext_resource type="Script" uid="uid://dvs7l44c454pc" path="res://script/game.gd" id="1_dbls1"]
+[ext_resource type="Script" uid="uid://06ruxbptq4in" path="res://script/filmgrain.gd" id="3_33cqm"]
+[ext_resource type="PackedScene" uid="uid://ss5jrwym5k1s" path="res://scene/circle.tscn" id="4_xwcet"]
+[ext_resource type="PackedScene" uid="uid://cssbb6gxps03u" path="res://scene/pass_button.tscn" id="5_p1ry8"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_13qdw"]
+frequency = 1.0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_xrivr"]
+width = 1152
+height = 648
+noise = SubResource("FastNoiseLite_13qdw")
+
 [node name="game" type="Node" unique_id=1167219862]
+script = ExtResource("1_dbls1")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1464292184]
+modulate = Color(1, 1, 1, 0.101960786)
+z_index = 4096
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = SubResource("NoiseTexture2D_xrivr")
+script = ExtResource("3_33cqm")
+
+[node name="blooddrawer" parent="." unique_id=337331105 instance=ExtResource("1_5kiuu")]
+position = Vector2(680, 391)
+
+[node name="Node2D" parent="." unique_id=490052931 instance=ExtResource("4_xwcet")]
+position = Vector2(159, 451)
+
+[node name="pass_button" parent="." unique_id=640981531 instance=ExtResource("5_p1ry8")]
+position = Vector2(965, 544)

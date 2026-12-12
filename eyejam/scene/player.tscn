@@ -1,7 +1,20 @@
 [gd_scene format=3 uid="uid://b5r63ati3f04v"]
 
-[ext_resource type="Script" uid="uid://b1rrm4iyk2swm" path="res://script/player.gd" id="1_hjaqi"]
 [ext_resource type="Texture2D" uid="uid://by37x7a06txod" path="res://icon.svg" id="1_xo3ru"]
+
+[sub_resource type="GDScript" id="GDScript_xo3ru"]
+script/source = "extends CharacterBody2D
+
+@export var speed = 400
+
+func get_input():
+	var input_direction = Input.get_vector(\"ui_left\", \"ui_right\", \"ui_up\", \"ui_down\")
+	velocity = input_direction * speed
+
+func _physics_process(delta):
+	get_input()
+	move_and_slide()
+"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
 size = Vector2(128, 128)
@@ -18,7 +31,7 @@ animations = [{
 }]
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=823910135]
-script = ExtResource("1_hjaqi")
+script = SubResource("GDScript_xo3ru")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=932566782]
 shape = SubResource("RectangleShape2D_13qdw")

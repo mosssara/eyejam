@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://ss5jrwym5k1s"]
+
+[ext_resource type="Script" uid="uid://d37ta5oig3ogc" path="res://script/circle.gd" id="1_0ws3j"]
+[ext_resource type="Texture2D" uid="uid://xp4eg81c75p6" path="res://assets/book.png" id="2_bgnqh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_13qdw"]
+radius = 87.28116
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ww3if"]
+atlas = ExtResource("2_bgnqh")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u327m"]
+atlas = ExtResource("2_bgnqh")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oyxy4"]
+atlas = ExtResource("2_bgnqh")
+region = Rect2(160, 48, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ww3if")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u327m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oyxy4")
+}],
+"loop": 1,
+"name": &"circle_tweak",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=490052931]
+script = ExtResource("1_0ws3j")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1974979292]
+volume_db = -20.0
+
+[node name="Timer" type="Timer" parent="." unique_id=594664394]
+one_shot = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1384988084]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1148683533]
+shape = SubResource("CircleShape2D_13qdw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D" unique_id=1016851269]
+texture_filter = 1
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_xrivr")
+animation = &"circle_tweak"
+frame = 2
+frame_progress = 0.71460706
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1526941720]
+texture_filter = 1
+scale = Vector2(5, 5)
+texture = ExtResource("2_bgnqh")
+region_enabled = true
+region_rect = Rect2(256, 192, 32, 32)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

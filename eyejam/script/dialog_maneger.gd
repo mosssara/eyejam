@@ -11,8 +11,6 @@ var cur_dialog: String = ""
 
 
 func _ready() -> void:
-	Global.random_passer()
-	print(Global.passer)
 	var file := FileAccess.open(dialog_module, FileAccess.READ)
 	dialogs = JSON.parse_string(file.get_as_text())
 	dialog_box.hide()
@@ -34,6 +32,7 @@ func _unhandled_input(event : InputEvent) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.is_pressed() and choice_pause == false:
 		if "end" in dialogs[cur_dialog]["next"]:
 			dialog_maneger.hide()
+			get_tree().change_scene_to_file("res://scene/game.tscn")
 			return
 		cur_dialog = dialogs[cur_dialog]["next"]
 		start_dialog(cur_dialog)
