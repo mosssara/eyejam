@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://biwii3t0ed7a0"]
+
+[ext_resource type="Script" uid="uid://b8tn4jnmj10mr" path="res://script/strike.gd" id="1_eppbs"]
+[ext_resource type="Texture2D" uid="uid://xp4eg81c75p6" path="res://assets/book.png" id="2_0sd1q"]
+
+[node name="strike" type="Node2D" unique_id=184022486]
+script = ExtResource("1_eppbs")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1818720467]
+texture_filter = 1
+scale = Vector2(5, 5)
+texture = ExtResource("2_0sd1q")
+region_enabled = true
+region_rect = Rect2(96, 208, 48, 16)

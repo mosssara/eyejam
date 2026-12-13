@@ -5,6 +5,11 @@
 [ext_resource type="Script" uid="uid://06ruxbptq4in" path="res://script/filmgrain.gd" id="3_33cqm"]
 [ext_resource type="PackedScene" uid="uid://ss5jrwym5k1s" path="res://scene/circle.tscn" id="4_xwcet"]
 [ext_resource type="PackedScene" uid="uid://cssbb6gxps03u" path="res://scene/pass_button.tscn" id="5_p1ry8"]
+[ext_resource type="Texture2D" uid="uid://n40bl8oxsi8c" path="res://assets/bg.png" id="6_qpk70"]
+[ext_resource type="Texture2D" uid="uid://bimxpy3ql7xd2" path="res://assets/table.png" id="7_ll5lq"]
+[ext_resource type="PackedScene" uid="uid://cym13vsjd76r5" path="res://scene/book.tscn" id="8_ll5lq"]
+[ext_resource type="AudioStream" uid="uid://b3bfeatwl2jrr" path="res://soundtrack/ha-pressure.wav" id="9_17rxn"]
+[ext_resource type="PackedScene" uid="uid://biwii3t0ed7a0" path="res://scene/strikecounter.tscn" id="10_yq8tf"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_13qdw"]
 frequency = 1.0
@@ -26,10 +31,46 @@ texture = SubResource("NoiseTexture2D_xrivr")
 script = ExtResource("3_33cqm")
 
 [node name="blooddrawer" parent="." unique_id=337331105 instance=ExtResource("1_5kiuu")]
-position = Vector2(680, 391)
+z_index = 2
+position = Vector2(757, 431)
 
-[node name="Node2D" parent="." unique_id=490052931 instance=ExtResource("4_xwcet")]
-position = Vector2(159, 451)
+[node name="circle" parent="." unique_id=490052931 instance=ExtResource("4_xwcet")]
+z_index = 1
+position = Vector2(92, 450)
 
 [node name="pass_button" parent="." unique_id=640981531 instance=ExtResource("5_p1ry8")]
-position = Vector2(965, 544)
+z_index = 1
+position = Vector2(405, 468)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1352088133]
+modulate = Color(1, 1, 1, 0.2509804)
+z_index = -2
+texture_filter = 1
+position = Vector2(577.5, 325)
+scale = Vector2(5, 5)
+texture = ExtResource("6_qpk70")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1683132850]
+z_index = -10
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1314385885]
+texture_filter = 1
+position = Vector2(577.5, 323.00003)
+scale = Vector2(5, 5)
+texture = ExtResource("7_ll5lq")
+
+[node name="Node2D" parent="." unique_id=754035604 instance=ExtResource("8_ll5lq")]
+position = Vector2(984, 472)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1432613030]
+stream = ExtResource("9_17rxn")
+volume_db = -20.0
+
+[node name="strike" parent="." unique_id=184022486 instance=ExtResource("10_yq8tf")]
+position = Vector2(685, 608)
+
+[connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]

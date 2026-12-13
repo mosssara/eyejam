@@ -1,0 +1,24 @@
+	{
+	  "start": { "name": "Boss", "text": "Hey, you're probably new here.", "next": "1" },
+	  "1": {
+		"name": "Boss",
+		"text": "Need help?",
+		"choices": [
+		  { "text": "Yes.", "next": "tutorial_1" },
+		  { "text": "I know how this is done.", "next": "skip_1" }
+		]
+	  },
+
+	"tutorial_1": { "name": "Boss", "text": "Alright.", "next": "tutorial_2" },
+	"tutorial_2": { "name": "Boss", "text": "Your main job is check whatever they are truely member of their cult.", "next": "tutorial_3" },
+	"tutorial_3": { "name": "Boss", "text": "just look at the book and compare", "next": "tutorial_4" },
+	"tutorial_4": { "name": "Boss", "text": "You will need thier blood.", "next": "tutorial_5" },
+	"tutorial_5": { "name": "Boss", "text": "Give them a knife.", "next": "tutorial_6" },
+	"tutorial_6": { "name": "Boss", "text": "If it don't look right", "next": "tutorial_7" },
+	"tutorial_7": { "name": "Boss", "text": "blood color wasn't correct, blood type was wrong or \nthe rank they tell don't make sense", "next": "tutorial_8" },
+	"tutorial_8": { "name": "Boss", "text": "just don't let them in", "next": "2" },
+
+	"2": { "name": "Boss", "text": "here is a knife", "next": "3" },
+	"3": { "name": "Boss", "text": "you are allow 2 mistake good luck.", "next": "end" }
+
+	}

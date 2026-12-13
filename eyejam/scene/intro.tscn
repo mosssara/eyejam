@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://dogw010uycaky"]
 
 [ext_resource type="Script" uid="uid://b77pgvvqtpfj3" path="res://script/dialog_maneger.gd" id="1_dlfbb"]
+[ext_resource type="Texture2D" uid="uid://n40bl8oxsi8c" path="res://assets/bg.png" id="2_lf28b"]
+[ext_resource type="Texture2D" uid="uid://bimxpy3ql7xd2" path="res://assets/table.png" id="3_wk1th"]
+[ext_resource type="Texture2D" uid="uid://xp4eg81c75p6" path="res://assets/book.png" id="4_nc68o"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
 font_size = 32
@@ -81,6 +84,30 @@ offset_bottom = 72.0
 grow_horizontal = 0
 grow_vertical = 2
 text = "No"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=177656753]
+modulate = Color(1, 1, 1, 0.2509804)
+z_index = -3
+texture_filter = 1
+position = Vector2(577.5, 325)
+scale = Vector2(5, 5)
+texture = ExtResource("2_lf28b")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1534877986]
+z_index = -1
+texture_filter = 1
+position = Vector2(577.5, 323.00003)
+scale = Vector2(5, 5)
+texture = ExtResource("3_wk1th")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=137705033]
+z_index = -2
+texture_filter = 1
+position = Vector2(568, 205.00003)
+scale = Vector2(5, 5)
+texture = ExtResource("4_nc68o")
+region_enabled = true
+region_rect = Rect2(354, 0, 56, 80)
 
 [connection signal="button_down" from="choice box/choice1" to="." method="_on_choice_1_button_down"]
 [connection signal="button_down" from="choice box/choice2" to="." method="_on_choice_2_button_down"]

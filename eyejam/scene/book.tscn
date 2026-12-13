@@ -1,21 +1,47 @@
 [gd_scene format=3 uid="uid://cym13vsjd76r5"]
 
-[ext_resource type="Texture2D" uid="uid://by37x7a06txod" path="res://icon.svg" id="1_du0vi"]
+[ext_resource type="Texture2D" uid="uid://xp4eg81c75p6" path="res://assets/book.png" id="1_du0vi"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_njqwk"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("1_du0vi")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
+[sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
+font_size = 12
 
-[node name="Node2D" type="Node2D" unique_id=1458879259]
+[sub_resource type="LabelSettings" id="LabelSettings_13qdw"]
+font_size = 12
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1807159907]
-position = Vector2(576, 579)
-sprite_frames = SubResource("SpriteFrames_njqwk")
-offset = Vector2(-1, 4)
+[node name="Node2D" type="Node2D" unique_id=754035604]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1126875885]
+texture_filter = 1
+scale = Vector2(5, 5)
+texture = ExtResource("1_du0vi")
+region_enabled = true
+region_rect = Rect2(3, 0, 58, 48)
+
+[node name="Label" type="Label" parent="." unique_id=331259937]
+offset_left = -136.0
+offset_top = -97.0
+offset_right = -96.0
+offset_bottom = -74.0
+text = "the ancient tide
+type: a, o
+color : ???
+rank: deep, eye, beak
+
+the distant one
+type: ???
+color: grey
+rank: None"
+label_settings = SubResource("LabelSettings_xrivr")
+
+[node name="Label2" type="Label" parent="." unique_id=1936889534]
+offset_left = 19.0
+offset_top = -95.0
+offset_right = 132.0
+offset_bottom = 22.0
+text = "The old tree
+type: ???
+blood color: green
+rank: branch, stem 
+,root
+"
+label_settings = SubResource("LabelSettings_13qdw")

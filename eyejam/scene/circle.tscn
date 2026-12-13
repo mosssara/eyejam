@@ -35,7 +35,7 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Node2D" type="Node2D" unique_id=490052931]
+[node name="circle" type="Node2D" unique_id=490052931]
 script = ExtResource("1_0ws3j")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1974979292]

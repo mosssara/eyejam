@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dwmpjrbev0a3o"]
+
+[ext_resource type="Script" uid="uid://cdyi5nrqtla1p" path="res://script/end.gd" id="1_acqqh"]
+[ext_resource type="AudioStream" uid="uid://cwnmhm2b3aj6m" path="res://soundtrack/click.mp3" id="2_u4okq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
+font_size = 32
+
+[node name="end" type="Node2D" unique_id=1765417992]
+script = ExtResource("1_acqqh")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=184702527]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=266445479]
+stream = ExtResource("2_u4okq")
+volume_db = -20.0
+
+[node name="Label" type="Label" parent="." unique_id=1100715170]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 459.0
+offset_top = 306.0
+offset_right = 460.0
+offset_bottom = 351.0
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_xrivr")

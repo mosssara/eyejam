@@ -10,15 +10,15 @@
 	  },
 
 	"tutorial_1": { "name": "Boss", "text": "Alright.", "next": "tutorial_2" },
-	"tutorial_2": { "name": "Boss", "text": "Your main job is security in this town.", "next": "tutorial_3" },
-	"tutorial_3": { "name": "Boss", "text": "But this town isn't exactly normal.", "next": "tutorial_4" },
-	"tutorial_4": { "name": "Boss", "text": "For some reason, this town really attracts… that type of people. You know?", "next": "tutorial_5" },
-	"tutorial_5": { "name": "Boss", "text": "You can't exactly deal with them on your own.", "next": "tutorial_6" },
-	"tutorial_6": { "name": "Boss", "text": "Instead of outright reject them", "next": "tutorial_7" },
-	"tutorial_7": { "name": "Boss", "text": "We just Control the gate", "next": "tutorial_8" },
-	"tutorial_8": { "name": "Boss", "text": "So, take this.", "next": "2" },
+	"tutorial_2": { "name": "Boss", "text": "Your main job is check whatever they are truely member of their cult.", "next": "tutorial_3" },
+	"tutorial_3": { "name": "Boss", "text": "just look at the book and compare", "next": "tutorial_4" },
+	"tutorial_4": { "name": "Boss", "text": "You will need thier blood.", "next": "tutorial_5" },
+	"tutorial_5": { "name": "Boss", "text": "Give them a knife.", "next": "tutorial_6" },
+	"tutorial_6": { "name": "Boss", "text": "If it don't look right", "next": "tutorial_7" },
+	"tutorial_7": { "name": "Boss", "text": "blood color wasn't correct, blood type was wrong or \nthe rank they tell don't make sense", "next": "tutorial_8" },
+	"tutorial_8": { "name": "Boss", "text": "just don't let them in", "next": "2" },
 
-	"2": { "name": "Boss", "text": "here is a checklist and a pen", "next": "3" },
-	"3": { "name": "Boss", "text": "just tick whatever box that you are sure", "next": "end" }
+	"2": { "name": "Boss", "text": "here is a knife", "next": "3" },
+	"3": { "name": "Boss", "text": "you are allow 2 mistake good luck.", "next": "end" }
 
 	}

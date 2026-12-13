@@ -1,24 +1,54 @@
 [gd_scene format=3 uid="uid://cijctggrp2jg5"]
 
 [ext_resource type="Script" uid="uid://cvvam4x0kkmma" path="res://script/passer.gd" id="1_rj41b"]
-[ext_resource type="Texture2D" uid="uid://by37x7a06txod" path="res://icon.svg" id="2_7p4d2"]
+[ext_resource type="Texture2D" uid="uid://xp4eg81c75p6" path="res://assets/book.png" id="2_7p4d2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vavb4"]
+atlas = ExtResource("2_7p4d2")
+region = Rect2(288, 0, 64, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hj7js"]
+atlas = ExtResource("2_7p4d2")
+region = Rect2(288, 96, 64, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vb8du"]
+atlas = ExtResource("2_7p4d2")
+region = Rect2(288, 192, 64, 80)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_7p4d2")
+"texture": SubResource("AtlasTexture_vavb4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hj7js")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vb8du")
 }],
 "loop": 1,
 "name": &"default",
-"speed": 5.0
+"speed": 10.0
 }]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
+font_size = 24
+font_color = Color(0.77, 0.29567996, 0.26179996, 0.49019608)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(226, 354.5)
 
 [node name="passer" type="Node2D" unique_id=1983699403]
 script = ExtResource("1_rj41b")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=883223644]
+z_index = -1
+texture_filter = 1
+scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_xrivr")
+autoplay = "default"
+frame_progress = 0.75844616
 
 [node name="Timer" type="Timer" parent="." unique_id=793075967]
 one_shot = true
@@ -26,5 +56,23 @@ one_shot = true
 [node name="Timer2" type="Timer" parent="." unique_id=1831925474]
 one_shot = true
 
+[node name="Label" type="Label" parent="." unique_id=840930755]
+offset_left = 147.0
+offset_top = -172.0
+offset_right = 187.0
+offset_bottom = -138.0
+label_settings = SubResource("LabelSettings_xrivr")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1779770854]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1306732479]
+position = Vector2(0, -15.75)
+shape = SubResource("RectangleShape2D_xrivr")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=3234445]
+volume_db = -20.0
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

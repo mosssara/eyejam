@@ -56,6 +56,7 @@ func _on_timer_3_timeout() -> void:
 	audio.set_stream(load("res://soundtrack/itemplace.mp3"))
 	audio.play()
 	blooddrawer.show()
+	blooddrawer.set_position(Vector2(blooddrawer.get_position()[0]-20,blooddrawer.get_position()[1]))
 	match Global.passer["blood_color"]:
 			"grey":
 				sprite_2d.set_region_rect(Rect2(81,49,32,20))

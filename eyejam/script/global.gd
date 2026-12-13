@@ -52,9 +52,9 @@ func random_passer():
 					passer["blood_color"] = ["???","grey"].pick_random()
 			"rank":
 				if passer["god"] == "The Anicient Tide":
-					passer["rank"] = ["The Branch", "The Stem", "The Root","???","???"].pick_random()
+					passer["rank"] = ["The Branch", "The Stem", "The Root","???","???","The Tooth","The Limb"].pick_random()
 				elif passer["god"] == "The Distant One":
-					passer["rank"] = ["The Branch", "The Stem", "The Root","The Deep", "The Eye", "The Beak"].pick_random()
+					passer["rank"] = ["The Branch", "The Stem", "The Root","The Deep", "The Eye", "The Beak","The Dead","The Far"].pick_random()
 				else:
-					passer["rank"] = ["The Deep", "The Eye", "The Beak","???","???"].pick_random()
+					passer["rank"] = ["The Deep", "The Eye", "The Beak","???","???","The Tree","The Leaf"].pick_random()
 		print("error:",error)
